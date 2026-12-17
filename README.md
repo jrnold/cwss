@@ -4,6 +4,8 @@
 [![Data: CC0 1.0](https://img.shields.io/badge/data-CC0%201.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 
+**Status: stable.** Data complete; corrections welcome.
+
 Data from the National Park Service's (NPS) [Civil War Soldiers and Sailors System](https://www.nps.gov/civilwar/soldiers-and-sailors-database.htm), and the code that turns its SQL Server backup into SQLite and Parquet files you can use without SQL Server.
 
 ## Get the data
