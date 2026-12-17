@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it as below.
+title: "Civil War Soldiers and Sailors Database"
+type: dataset
+authors:
+  - family-names: Arnold
+    given-names: Jeffrey B.
+doi: 10.5281/zenodo.23905004
+repository-code: https://github.com/jrnold/cwss
+license: CC0-1.0
+keywords:
+  - American Civil War
+  - soldiers
+  - military history
+  - SQLite
+  - Parquet
+abstract: >-
+  Data from the National Park Service's Civil War Soldiers and Sailors System, converted from its SQL
+  Server backup into SQLite and Parquet files that can be used without SQL Server (30 tables), with
+  the code that builds them.
+references:
+  - type: data
+    title: "Civil War Soldiers and Sailors System"
+    authors:
+      - name: National Park Service
+    url: https://www.nps.gov/civilwar/soldiers-and-sailors-database.htm
